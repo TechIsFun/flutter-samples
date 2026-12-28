@@ -27,7 +27,7 @@ jobs:
         project: ["healthkit", "connectionrequired", "userlocation", "dynamicinitialroute"]
 
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
     
       - name: Set up JDK
         uses: actions/setup-java@v3
